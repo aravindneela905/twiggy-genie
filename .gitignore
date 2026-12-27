@@ -1,0 +1,54 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+.next/
+out/
+dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Local database volumes
+.postgres-data/
+
+# Additional local environments
+/.venv-1/
+/backend/.venv/
+
+
+# Local logs and backup files
+*.log
+*.bak
+
+# Generated evaluation reports
+evaluations/**/reports/
+
+# Local backups and build cache
+backend/backups/
+*.tsbuildinfo
+
+# Accidental duplicate files
+backend/app/backend/
+backend/app/core/backend/
+
+# Excluded test cases
+backend/tests/
+frontend/test/
